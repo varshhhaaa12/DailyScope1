@@ -1,0 +1,11 @@
+{
+  "name": "dailyscope",
+  "version": "1.0.0",
+  "description": "DailyScope — AI-Powered Current Affairs Hub",
+  "scripts": {
+    "frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "backend": "venv/bin/python backend/run.py",
+    "test:backend": "venv/bin/pytest backend/tests"
+  }
+}
